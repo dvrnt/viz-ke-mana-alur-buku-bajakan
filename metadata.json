@@ -1,0 +1,6 @@
+{
+  "name": "Peta Alur E-Book Bajakan",
+  "description": "Visualisasi interaktif perjalanan file e-book bajakan dari proses scanning di Indonesia hingga dipasarkan di Malaysia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

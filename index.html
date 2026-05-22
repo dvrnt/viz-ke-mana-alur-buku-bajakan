@@ -1,0 +1,747 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buku Bajakan Indonesia Melintas Sampai Malaysia - Kompas.id</title>
+  
+  <!-- Load Google Fonts (Lora and PT Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  
+  <!-- Load Tailwind CSS Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            lora: ['Lora', 'serif'],
+            ptsans: ['"PT Sans"', 'sans-serif'],
+          },
+          colors: {
+            kblue: '#00599A',    // Kompas Signature Blue
+            kred: '#c92b2c',     // Red Accent
+            kgold: '#F3C727',    // Gold Accent
+            mapsea: '#ebf2f7',   // Clean OSM grayish-blue Sea
+            mapland: '#f4f3f0',  // Clean OSM light gray Landmass
+            mapborder: '#b2babb',// Clean slate gray outline
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Prevent default font overrides and set default typefaces */
+    body {
+      font-family: 'Lora', serif;
+      background-color: #ffffff;
+      color: #000000;
+    }
+    
+    /* Elegant styling for tables and metadata lists */
+    .font-keyword {
+      font-family: 'PT Sans', sans-serif;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #c92b2c;
+      letter-spacing: 0.05em;
+    }
+    
+    /* Fine-tune scrollbars for horizontal tables */
+    .custom-scrollbar::-webkit-scrollbar {
+      height: 6px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-track {
+      background: #f1f1f1;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: #888;
+      border-radius: 3px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+      background: #555;
+    }
+  </style>
+</head>
+<body class="bg-white min-h-screen flex flex-col justify-between antialiased">
+
+  <!-- Core Content Wrapper -->
+  <div class="w-full max-w-4xl mx-auto px-4 py-6 md:py-10 flex-1">
+    
+    <!-- Editorial Header (Styled in Kompas news style) -->
+    <header class="border-b-2 border-black pb-4 mb-6">
+      <!-- Title: Lora 700 (Title Case) -->
+      <h1 class="font-lora font-bold text-2xl sm:text-3xl md:text-4xl text-black tracking-tight leading-tight">
+        Buku Bajakan Indonesia Melintas Sampai Malaysia
+      </h1>
+    </header>
+
+    <!-- Main Container: Map First, then Metadata Selector & Sheet Underneath -->
+    <main class="space-y-6">
+      
+      <!-- Top Section: Large Immersive Map -->
+      <section class="w-full bg-white border border-stone-200 rounded shadow-sm overflow-hidden flex flex-col">
+        <!-- Interactive Map Frame with its exact specified golden palette -->
+        <div class="relative w-full aspect-square bg-mapsea flex flex-col overflow-hidden">
+          
+          <!-- North Arrow Graphic (Repositioned to Top-Right to prevent overlap) -->
+          <div class="absolute top-4 right-4 opacity-50 z-10 pointer-events-none hidden sm:flex flex-col items-center">
+            <svg width="24" height="32" viewBox="0 0 24 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Precise North arrow shape -->
+              <path d="M12 2 L20 14 L12 11 L4 14 Z" fill="#475569" />
+              <line x1="12" y1="11" x2="12" y2="30" stroke="#475569" stroke-width="1.5" />
+            </svg>
+            <span class="font-mono text-[10px] font-bold text-slate-600 mt-0.5">N</span>
+          </div>
+
+          <!-- Base SVG Cartographic Display -->
+          <svg
+            id="indo-my-map"
+            viewBox="0 0 800 800"
+            class="w-full h-full object-cover relative z-0 select-none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <!-- Navigation lines & grids (Aesthetic) -->
+            <g stroke="#ffffff" stroke-width="0.5" stroke-dasharray="3 9" opacity="0.4">
+              <line x1="100" y1="0" x2="100" y2="800" />
+              <line x1="200" y1="0" x2="200" y2="800" />
+              <line x1="300" y1="0" x2="300" y2="800" />
+              <line x1="400" y1="0" x2="400" y2="800" />
+              <line x1="500" y1="0" x2="500" y2="800" />
+              <line x1="600" y1="0" x2="600" y2="800" />
+              <line x1="700" y1="0" x2="700" y2="800" />
+              
+              <line x1="0" y1="100" x2="800" y2="100" />
+              <line x1="0" y1="200" x2="800" y2="200" />
+              <line x1="0" y1="300" x2="800" y2="300" />
+              <line x1="0" y1="400" x2="800" y2="400" />
+              <line x1="0" y1="500" x2="800" y2="500" />
+              <line x1="0" y1="600" x2="800" y2="600" />
+              <line x1="0" y1="700" x2="800" y2="700" />
+            </g>
+
+            <!-- SUMATRA (Detailed coastlines, Ivory Fill, Earthy Outline) -->
+            <path 
+              d="M 55,40 L 62,48 L 72,55 L 75,70 L 68,90 L 82,110 L 98,124 L 105,135 L 115,160 L 132,190 L 140,205 L 155,225 L 165,240 L 175,280 L 192,315 L 210,345 L 225,385 L 232,400 L 255,432 L 268,450 L 288,472 L 305,488 L 325,504 L 345,515 L 372,532 L 390,545 L 415,558 L 430,565 L 452,578 L 470,585 L 490,588 L 505,590 L 515,595 L 518,590 L 511,575 L 505,565 L 492,560 L 480,550 L 460,535 L 440,515 L 410,490 L 380,460 L 340,430 L 315,395 L 290,360 L 255,320 L 246,305 L 248,285 L 240,265 L 235,235 L 225,210 L 210,180 L 185,150 L 160,115 L 135,90 L 105,65 L 75,45 Z" 
+              fill="#f4f3f0" 
+              stroke="#b2babb" 
+              stroke-width="1.2"
+            />
+
+            <!-- PENINSULAR MALAYSIA (Detailed coastlines, Ivory Fill, Earthy Outline) -->
+            <path 
+              d="M 305,0 L 312,20 L 310,45 L 318,65 L 324,78 L 332,85 L 342,105 L 340,125 L 355,145 L 372,165 L 395,190 L 418,205 L 440,215 L 455,220 L 468,222 L 474,218 L 472,210 L 465,190 L 458,165 L 450,140 L 448,115 L 435,90 L 438,70 L 430,45 L 420,25 L 425,0 Z" 
+              fill="#f4f3f0" 
+              stroke="#b2babb" 
+              stroke-width="1.2"
+            />
+
+            <!-- WEST JAVA (Detailed coastlines, Ivory Fill, Earthy Outline) -->
+            <path 
+              d="M 545,660 L 542,610 L 555,595 L 575,585 L 600,582 L 625,588 L 655,592 L 678,595 L 710,598 L 740,600 L 775,604 L 800,606 L 800,660 Z" 
+              fill="#f4f3f0" 
+              stroke="#b2babb"  
+              stroke-width="1.2"
+            />
+
+            <!-- SINGAPORE (Detailed Singapore shape) -->
+            <path 
+              d="M 473,215 L 480,213 L 483,216 L 481,220 L 474,221 L 471,218 Z" 
+              fill="#f4f3f0" 
+              stroke="#b2babb" 
+              stroke-width="1"
+            />
+
+            <!-- BANGKA ISLAND (Detailed Bangka Island) -->
+            <path 
+              d="M 515,475 L 525,478 L 535,482 L 545,492 L 542,501 L 538,505 L 525,510 L 512,502 L 507,488 Z" 
+              fill="#f4f3f0" 
+              stroke="#b2babb" 
+              stroke-width="1"
+            />
+
+            <!-- BELITUNG ISLAND (Highlighted in gold border for core origin focus) -->
+            <path 
+              d="M 572,508 L 585,502 L 594,507 L 597,515 L 591,524 L 579,522 L 571,514 Z" 
+              fill="#f4f3f0" 
+              stroke="#F3C727" 
+              stroke-width="2.5"
+            />
+
+            <!-- Custom Geographical Labels (PT Sans style) -->
+            <g class="font-ptsans text-[10px] fill-stone-700/60 uppercase tracking-widest pointer-events-none select-none">
+              <text x="240" y="220" transform="rotate(-33, 240, 220)">Selat Malaka</text>
+              <text x="580" y="140">Laut China Selatan</text>
+              <text x="610" y="470" transform="rotate(-15, 610, 470)">Selat Karimata</text>
+              <text x="140" y="380">Sumatera</text>
+              <text x="350" y="40">Semenanjung Melayu</text>
+              <text x="478" y="235" class="text-[8px] fill-stone-650">Singapura</text>
+            </g>
+
+            <!-- SOLID REALISTIC CURVED LINE: From Jakarta to Kuala Lumpur -->
+            <!-- The main, high-attention flow lane, colored Kompas Blue -->
+            <path
+              d="M 678,595 Q 450,310 375,108"
+              fill="none"
+              stroke="#00599A"
+              stroke-width="4.5"
+              stroke-linecap="round"
+              id="jkt-kl-line"
+              class="transition-all duration-300"
+            />
+            
+            <!-- Flashing core animation trace for digital route flow -->
+            <path
+              d="M 678,595 Q 450,310 375,108"
+              fill="none"
+              stroke="#F3C727"
+              stroke-width="1.8"
+              stroke-dasharray="10 15"
+              stroke-linecap="round"
+              id="jkt-kl-trace"
+            />
+
+            <!-- PINS & INTERACTION NODES -->
+            <!-- Jakarta Node -->
+            <g transform="translate(678, 595)">
+              <circle cx="0" cy="0" r="12" fill="none" stroke="#00599A" stroke-width="1" stroke-dasharray="3 3" class="animate-spin" style="transform-origin: 0px 0px; animation-duration: 8s" />
+              <circle cx="0" cy="0" r="6" fill="#00599A" />
+              <circle cx="0" cy="0" r="2.5" fill="#ffffff" />
+              
+              <!-- Map Tag Label -->
+              <rect x="-70" y="-8" width="60" height="15" fill="white" stroke="#00599A" stroke-width="1" rx="2" opacity="0.9" />
+              <text x="-40" y="2.5" text-anchor="middle" class="font-ptsans font-bold text-[9px] fill-kblue">JAKARTA</text>
+            </g>
+
+            <!-- Kuala Lumpur Target Node -->
+            <g transform="translate(375, 108)">
+              <!-- Glowing circle indicating sell point -->
+              <circle cx="0" cy="0" r="12" fill="none" stroke="#c92b2c" stroke-width="1" stroke-dasharray="3 3" class="animate-spin" style="transform-origin: 0px 0px; animation-duration: 6s" />
+              <circle cx="0" cy="0" r="6" fill="#c92b2c" />
+              <circle cx="0" cy="0" r="2.5" fill="#ffffff" />
+              
+              <!-- Map Tag Label -->
+              <rect x="10" y="-8" width="65" height="15" fill="white" stroke="#c92b2c" stroke-width="1" rx="2" opacity="0.9" />
+              <text x="42.5" y="2.5" text-anchor="middle" class="font-ptsans font-bold text-[9px] fill-kred">MALAYSIA</text>
+            </g>
+
+            <!-- INTERACTIVE PROOF STAGES (Malaysia to Jakarta) -->
+            <g id="proof-steps-group">
+              <!-- Step 1 Node -->
+              <g id="map-step-1" class="cursor-pointer" onclick="selectStep(1)">
+                <!-- Pulse circle -->
+                <circle cx="375" cy="108" r="14" fill="#00599A" opacity="0" class="transition-all duration-300" id="map-step-pulse-1" />
+                <circle cx="375" cy="108" r="6.5" fill="#78716c" stroke="#ffffff" stroke-width="1.5" id="map-step-dot-1" class="transition-all duration-300" />
+                <text x="375" y="93" text-anchor="middle" class="font-ptsans font-bold text-[8px] fill-[#00599A] hidden transition-all" id="map-step-lbl-1">Langkah 1</text>
+              </g>
+
+              <!-- Step 2 Node -->
+              <g id="map-step-2" class="cursor-pointer" onclick="selectStep(2)">
+                <circle cx="422" cy="214" r="14" fill="#00599A" opacity="0" class="transition-all duration-300" id="map-step-pulse-2" />
+                <circle cx="422" cy="214" r="5" fill="#78716c" stroke="#ffffff" stroke-width="1.5" id="map-step-dot-2" class="transition-all duration-300" />
+                <text x="422" y="199" text-anchor="middle" class="font-ptsans font-bold text-[8px] fill-[#00599A] hidden transition-all" id="map-step-lbl-2">Langkah 2</text>
+              </g>
+
+              <!-- Step 3 Node -->
+              <g id="map-step-3" class="cursor-pointer" onclick="selectStep(3)">
+                <circle cx="488" cy="331" r="14" fill="#00599A" opacity="0" class="transition-all duration-300" id="map-step-pulse-3" />
+                <circle cx="488" cy="331" r="5" fill="#78716c" stroke="#ffffff" stroke-width="1.5" id="map-step-dot-3" class="transition-all duration-300" />
+                <text x="488" y="316" text-anchor="middle" class="font-ptsans font-bold text-[8px] fill-[#00599A] hidden transition-all" id="map-step-lbl-3">Langkah 3</text>
+              </g>
+
+              <!-- Step 4 Node -->
+              <g id="map-step-4" class="cursor-pointer" onclick="selectStep(4)">
+                <circle cx="574" cy="458" r="14" fill="#00599A" opacity="0" class="transition-all duration-300" id="map-step-pulse-4" />
+                <circle cx="574" cy="458" r="5" fill="#78716c" stroke="#ffffff" stroke-width="1.5" id="map-step-dot-4" class="transition-all duration-300" />
+                <text x="574" y="443" text-anchor="middle" class="font-ptsans font-bold text-[8px] fill-[#00599A] hidden transition-all" id="map-step-lbl-4">Langkah 4</text>
+              </g>
+
+              <!-- Step 5 Node -->
+              <g id="map-step-5" class="cursor-pointer" onclick="selectStep(5)">
+                <circle cx="678" cy="595" r="16" fill="#00599A" opacity="0" class="transition-all duration-300" id="map-step-pulse-5" />
+                <circle cx="678" cy="595" r="7.5" fill="#78716c" stroke="#ffffff" stroke-width="1.5" id="map-step-dot-5" class="transition-all duration-300" />
+                <text x="678" y="575" text-anchor="middle" class="font-ptsans font-bold text-[8px] fill-[#00599A] hidden transition-all" id="map-step-lbl-5">Langkah 5</text>
+              </g>
+            </g>
+          </svg>
+
+          <!-- Interactive proof-popup box (Dynamic overlay positioned relative to active stage) -->
+          <div id="proof-popup" class="absolute bg-white/95 border-l-4 border-[#00599A] p-2.5 rounded shadow-xl z-30 w-[190px] sm:w-[230px] pointer-events-auto transition-all duration-300 flex flex-col gap-1.5 select-none" style="display: none;">
+            <div class="flex items-center justify-between border-b border-stone-150 pb-1">
+              <span class="font-ptsans font-bold text-kred uppercase tracking-wider text-[10px] sm:text-[11px] block" id="popup-title">1/5</span>
+              <button onclick="closePopup()" class="text-stone-400 hover:text-stone-700 text-xs font-bold leading-none select-none hover:bg-stone-100 p-0.5 rounded transition-colors" title="Tutup">&times;</button>
+            </div>
+            <p class="font-lora text-stone-850 text-[10px] sm:text-[11px] leading-relaxed" id="popup-text">
+              E-book berbahasa Indonesia dijual di laman dagang Malaysia
+            </p>
+            <!-- Navigation Inside Popup -->
+            <div class="flex items-center justify-between pt-1 border-t border-stone-100/60 mt-0.5 text-[9px] sm:text-[10px]">
+              <button id="popup-prev-btn" onclick="prevStep()" class="font-ptsans font-bold text-stone-500 hover:text-black hover:underline disabled:opacity-35 disabled:no-underline flex items-center gap-0.5">
+                &larr; Sebelumnya
+              </button>
+              <button id="popup-next-btn" onclick="nextStep()" class="font-ptsans font-bold text-kblue hover:text-blue-800 hover:underline disabled:opacity-35 disabled:no-underline flex items-center gap-0.5">
+                Lanjut &rarr;
+              </button>
+            </div>
+          </div>
+
+          <!-- Bottom-Left Map Overlays: Stacking Penjual E-book and Rincian Metadata -->
+          <div class="absolute bottom-2 left-2 sm:bottom-2.5 sm:left-2.5 z-20 flex flex-col gap-1 sm:gap-1.5 w-[115px] sm:w-[170px] pointer-events-none">
+            
+            <!-- Malaysian E-Book Seller Info Box -->
+            <div class="pointer-events-auto bg-white/95 border border-mapborder p-1 sm:p-1.5 rounded shadow-sm w-full text-[7.5px] sm:text-[9.5px]">
+              <span class="font-ptsans font-bold text-kred block tracking-normal text-[7.5px] sm:text-[9px] mb-0.5 sm:mb-1 select-none">- Penjual E-book Bajakan</span>
+
+              <!-- Interactive selector tabs inside map -->
+              <div class="flex flex-col gap-0.5 font-ptsans whitespace-nowrap">
+                <button 
+                  id="btn-rendesvouz" 
+                  onclick="selectBook('1')"
+                  class="w-full text-left px-1 py-0.5 sm:py-1 border-l-2 border-kblue bg-kblue/10 text-kblue font-bold tracking-tight rounded-r transition-all focus:outline-none text-[7.5px] sm:text-[9px] truncate"
+                >
+                  Rendezvous LibXXXX
+                </button>
+                <button 
+                  id="btn-matrix" 
+                  onclick="selectBook('2')"
+                  class="w-full text-left px-1 py-0.5 sm:py-1 border-l-2 border-stone-300 bg-white text-stone-700 font-bold tracking-tight rounded-r hover:bg-stone-50 transition-all focus:outline-none text-[7.5px] sm:text-[9px] truncate"
+                >
+                  Matrix DigXXXX Store
+                </button>
+              </div>
+            </div>
+
+            <!-- Rincian Metadata Overlay (Stacked below) -->
+            <div class="pointer-events-auto bg-white/95 border border-mapborder p-1 sm:p-1.5 rounded shadow-sm w-full text-[7.5px] sm:text-[9px] flex flex-col gap-0.5 sm:gap-1">
+              <div class="flex items-center gap-0.5 sm:gap-1 border-b border-stone-200 pb-0.5">
+                <span class="w-1 h-1 rounded-full bg-kblue"></span>
+                <span class="font-ptsans font-bold text-kblue text-[7.5px] sm:text-[9px] uppercase tracking-wider">Rincian Metadata</span>
+              </div>
+
+              <!-- Hidden Title & Author elements to preserve JS compatibility -->
+              <span id="active-title" class="hidden"></span>
+              <span id="active-author" class="hidden"></span>
+
+              <!-- Properties Column Stack -->
+              <div class="space-y-0.5 sm:space-y-1 font-ptsans">
+                <div>
+                  <span class="font-keyword text-[6.5px] sm:text-[7.5px] block mb-0.5 text-stone-550">[Filename]</span>
+                  <div class="font-mono text-[6.5px] sm:text-[8px] bg-stone-50 p-0.5 border border-stone-200/60 rounded break-all select-all font-semibold text-stone-800 leading-tight" id="df-filename">
+                    Sang_Pemimpi_tetralogi_laskar_pelangi_no_2--_Andrea_Hirata.pdf
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-0.5">
+                  <div>
+                    <span class="font-keyword text-[6.5px] sm:text-[7.5px] block mb-0.5 text-stone-550">[CreateDate]</span>
+                    <span class="font-mono text-[6.5px] sm:text-[7.5px] text-stone-700 block bg-stone-50 p-0.5 border border-stone-200/60 rounded break-all leading-tight" id="df-createdate">2013-07-17</span>
+                  </div>
+                  <div>
+                    <span class="font-keyword text-[6.5px] sm:text-[7.5px] block mb-0.5 text-stone-550">[ModifyDate]</span>
+                    <span class="font-mono text-[6.5px] sm:text-[7.5px] text-stone-700 block bg-stone-50 p-0.5 border border-stone-200/60 rounded break-all leading-tight" id="df-modifydate">2013-07-17</span>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-0.5">
+                  <div>
+                    <span class="font-keyword text-[6.5px] sm:text-[7.5px] block mb-0.5 text-stone-550">[Scan Utility]</span>
+                    <span class="font-mono text-[6.5px] sm:text-[8px] text-stone-800 block bg-stone-50 p-0.5 border border-stone-200/60 rounded font-semibold truncate" id="df-creator" title="Adobe Acrobat Pro Extended 9.0.0">Adobe Acrobat...</span>
+                  </div>
+                  <div>
+                    <span class="font-keyword text-[6.5px] sm:text-[7.5px] block mb-0.5 text-stone-550">[Producer Tool]</span>
+                    <span class="font-mono text-[6.5px] sm:text-[8px] text-stone-800 block bg-stone-50 p-0.5 border border-stone-200/60 rounded truncate" id="df-producer" title="Tidak ada">Tidak ada</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Integrated Caption & Source Tag right below the Map Frame inside same section -->
+        <div class="flex items-center gap-1.5 text-[10px] sm:text-[11px] font-ptsans text-stone-600 px-3 py-2 border-t border-stone-100 bg-stone-50/40 select-none">
+          <span class="w-1.5 h-1.5 rounded-full bg-kred"></span>
+          <span class="font-bold font-lora">Sumber: Penelusuran Tim Investigasi Kompas</span>
+        </div>
+      </section>
+    </main>
+
+  </div>
+
+  <!-- Clear Minimal Infographic Footer spacer -->
+  <footer class="w-full py-4 mt-6">
+  </footer>
+
+  <!-- State Manager and TSV loader vanilla script block -->
+  <script>
+    // Universal App State
+    let activeBookId = "1";
+    let booksData = [];
+
+    // Complete hardcoded database in case data.txt fallback is activated (or running on offline github pages raw)
+    const fallbackData = [
+      {
+        id: "1",
+        book_title: "Sang Pemimpi",
+        author: "Andrea Hirata",
+        year: "2013",
+        file_name: "Sang_Pemimpi_tetralogi_laskar_pelangi_no_2--_Andrea_Hirata.pdf",
+        file_size: "1351 kB",
+        page_count: "Tidak ada",
+        create_date: "2013:07:17 15:31:51+07:00",
+        creator: "Adobe Acrobat Pro Extended 9.0.0",
+        modify_date: "2013:07:17 15:31:51+07:00",
+        producer: "Tidak ada",
+        store_name: "Rendesvouz LibXXXX",
+        origin_location: "Gantung, Belitung Timur, Indonesia",
+        scanning_location: "Jakarta, Indonesia",
+        distribution_location: "Kuala Lumpur, Malaysia",
+        bidang_ilmu: "Sastra &amp; Fiksi"
+      },
+      {
+        id: "2",
+        book_title: "Laskar Pelangi",
+        author: "Andrea Hirata",
+        year: "2008",
+        file_name: "Laskar_Pelangi_-_Tetralogi_Laskar_Pelangi_1_Andrea_Hirata.pdf",
+        file_size: "780 kB",
+        page_count: "301 Halaman",
+        create_date: "2008:04:13 00:41:00-07:00",
+        creator: "Nitro PDF 5.1",
+        modify_date: "2008:04:13 00:41:00-07:00",
+        producer: "BCL easyPDF 5.10 (0420)",
+        store_name: "Matrix DigXXXX Store",
+        origin_location: "Gantung, Belitung Timur, Indonesia",
+        scanning_location: "Jakarta, Indonesia",
+        distribution_location: "Kuala Lumpur, Malaysia",
+        bidang_ilmu: "Sastra &amp; Fiksi"
+      }
+    ];
+
+    // Simple TSV Line parser
+    function parseTSV(text) {
+      const lines = text.trim().split("\n");
+      if (lines.length < 2) return [];
+      
+      const headers = lines[0].split("\t").map(h => h.trim());
+      const records = [];
+      
+      for (let i = 1; i < lines.length; i++) {
+        const line = lines[i];
+        if (!line.trim()) continue;
+        
+        const values = line.split("\t");
+        const obj = {};
+        headers.forEach((header, idx) => {
+          obj[header] = values[idx] ? values[idx].trim() : "";
+        });
+        records.push(obj);
+      }
+      return records;
+    }
+
+    // Active state selection update
+    function selectBook(id) {
+      activeBookId = id;
+      
+      // Update interactive buttons
+      const btnRendesvouz = document.getElementById("btn-rendesvouz");
+      const btnMatrix = document.getElementById("btn-matrix");
+      const lineMap = document.getElementById("jkt-kl-line");
+      const traceMap = document.getElementById("jkt-kl-trace");
+      const storeDesc = document.getElementById("df-store-desc");
+
+      if (activeBookId === "1") {
+        // Highlight Rendesvouz
+        if (btnRendesvouz) btnRendesvouz.className = "w-full text-left px-1 py-0.5 sm:py-1 border-l-2 border-kblue bg-kblue/10 text-kblue font-bold tracking-tight rounded-r transition-all focus:outline-none text-[7.5px] sm:text-[9px] truncate";
+        if (btnMatrix) btnMatrix.className = "w-full text-left px-1 py-0.5 sm:py-1 border-l-2 border-stone-300 bg-white text-stone-700 font-bold tracking-tight rounded-r hover:bg-stone-50 transition-all focus:outline-none text-[7.5px] sm:text-[9px] truncate";
+        
+        // Match JKT-KL Line color
+        if (lineMap) lineMap.setAttribute("stroke", "#00599A");
+        if (traceMap) traceMap.setAttribute("stroke", "#F3C727");
+
+        if (storeDesc) {
+          storeDesc.innerHTML = "Menjual novel bajakan <strong>\"Sang Pemimpi\"</strong> versi elektronik (PDF). Terdeteksi menggunakan Adobe Acrobat Pro Extended 9.0.0.";
+        }
+      } else {
+        // Highlight Matrix
+        if (btnRendesvouz) btnRendesvouz.className = "w-full text-left px-1 py-0.5 sm:py-1 border-l-2 border-stone-300 bg-white text-stone-700 font-bold tracking-tight rounded-r hover:bg-stone-50 transition-all focus:outline-none text-[7.5px] sm:text-[9px] truncate";
+        if (btnMatrix) btnMatrix.className = "w-full text-left px-1 py-0.5 sm:py-1 border-l-2 border-kred bg-kred/10 text-kred font-bold tracking-tight rounded-r transition-all focus:outline-none text-[7.5px] sm:text-[9px] truncate";
+        
+        // Match JKT-KL Line color
+        if (lineMap) lineMap.setAttribute("stroke", "#c92b2c");
+        if (traceMap) traceMap.setAttribute("stroke", "#F3C727");
+
+        if (storeDesc) {
+          storeDesc.innerHTML = "Menjual novel bajakan <strong>\"Laskar Pelangi\"</strong> versi elektronik (PDF). Terdeteksi di-scan menggunakan Nitro PDF 5.1.";
+        }
+      }
+
+      // Populate Exif table details safely checking for element existence
+      const activeBook = booksData.find(b => b.id === id) || fallbackData[0];
+      if (activeBook) {
+        const elTitle = document.getElementById("active-title");
+        const elAuthor = document.getElementById("active-author");
+        const elFilename = document.getElementById("df-filename");
+        const elFilesize = document.getElementById("df-filesize");
+        const elPages = document.getElementById("df-pages");
+        const elCreateDate = document.getElementById("df-createdate");
+        const elModifyDate = document.getElementById("df-modifydate");
+        const elCreator = document.getElementById("df-creator");
+        const elProducer = document.getElementById("df-producer");
+
+        if (elTitle) elTitle.textContent = activeBook.book_title || activeBook.bookTitle || "Sang Pemimpi";
+        if (elAuthor) elAuthor.textContent = `${activeBook.author} (Tahun ${activeBook.year})`;
+        if (elFilename) elFilename.textContent = activeBook.file_name || activeBook.fileName;
+        if (elFilesize) elFilesize.textContent = activeBook.file_size || activeBook.fileSize;
+        if (elPages) elPages.textContent = activeBook.page_count || activeBook.pageCount || "Tidak ada";
+        if (elCreateDate) elCreateDate.textContent = activeBook.create_date || activeBook.createDate;
+        if (elModifyDate) elModifyDate.textContent = activeBook.modify_date || activeBook.modifyDate;
+        if (elCreator) elCreator.textContent = activeBook.creator;
+        if (elProducer) elProducer.textContent = activeBook.producer;
+      }
+    }
+
+    // Interactive Step Tracker State Handlers
+    let currentStep = 1;
+
+    const stepsData = [
+      {
+        id: 1,
+        x: 375,
+        y: 108,
+        align: "bottom",
+        text: "E-book berbahasa Indonesia dijual di laman dagang Malaysia."
+      },
+      {
+        id: 2,
+        x: 422,
+        y: 214,
+        align: "bottom",
+        text: "Setelah transaksi, seseorang bernama Ahmad N mengirimkan e-book via surel."
+      },
+      {
+        id: 3,
+        x: 488,
+        y: 331,
+        align: "bottom",
+        text: "Hasil analisa metadata, sejumlah e-book itu diproduksi sejak 2008 dan 2013 dari laman berbahasa Indonesia."
+      },
+      {
+        id: 4,
+        x: 574,
+        y: 458,
+        align: "top",
+        text: "Sejumlah e-book menyimpan watermark \"PDF by Kang XXXX\" serta \"anesularXXXX.blogspot.com\"."
+      },
+      {
+        id: 5,
+        x: 678,
+        y: 595,
+        align: "top",
+        text: "Buku-buku bajakan itu dipastikan berasal dari Indonesia."
+      }
+    ];
+
+    function closePopup() {
+      const popup = document.getElementById("proof-popup");
+      if (popup) {
+        popup.style.display = "none";
+      }
+    }
+
+    function selectStep(stepIndex) {
+      if (stepIndex < 1 || stepIndex > 5) return;
+      currentStep = stepIndex;
+
+      const stepInfo = stepsData[stepIndex - 1];
+
+      // Update map pop-up content and position
+      const popup = document.getElementById("proof-popup");
+      const popupTitle = document.getElementById("popup-title");
+      const popupText = document.getElementById("popup-text");
+      const prevBtn = document.getElementById("popup-prev-btn");
+      const nextBtn = document.getElementById("popup-next-btn");
+
+      if (popup && stepInfo) {
+        popup.style.display = "flex";
+        popupTitle.textContent = `${stepIndex}/5`;
+        popupText.textContent = stepInfo.text;
+
+        // Position coordinates mathematically aligned with square aspect-ratio layout
+        const leftPct = (stepInfo.x / 800) * 100;
+        const topPct = (stepInfo.y / 800) * 100;
+
+        popup.style.left = `${leftPct}%`;
+        popup.style.top = `${topPct}%`;
+
+        // Dynamic translate styles based on node alignment and borders
+        if (stepInfo.id === 5) {
+          popup.style.transform = "translate(-85%, -115%)";
+          popup.style.borderColor = "#c92b2c"; // Match Jakarta red node accent
+        } else if (stepInfo.id === 1) {
+          popup.style.transform = "translate(-15%, 15px)";
+          popup.style.borderColor = "#00599A"; // Match Malaysia blue node accent
+        } else if (stepInfo.id === 4) {
+          popup.style.transform = "translate(-50%, -115%)";
+          popup.style.borderColor = "#00599a";
+        } else {
+          if (stepInfo.align === "top") {
+            popup.style.transform = "translate(-50%, -115%)";
+          } else {
+            popup.style.transform = "translate(-50%, 15px)";
+          }
+          popup.style.borderColor = "#00599a";
+        }
+
+        // Handle disabled bounds for buttons inside popup
+        if (prevBtn) prevBtn.disabled = (currentStep === 1);
+        if (nextBtn) nextBtn.disabled = (currentStep === 5);
+      }
+
+      // Update active state for SVG map dots
+      for (let i = 1; i <= 5; i++) {
+        const dot = document.getElementById(`map-step-dot-${i}`);
+        const pulse = document.getElementById(`map-step-pulse-${i}`);
+        const lbl = document.getElementById(`map-step-lbl-${i}`);
+        
+        if (i === currentStep) {
+          // Active state styling for dots
+          if (dot) {
+            dot.setAttribute("fill", i === 5 ? "#c92b2c" : "#00599a");
+            dot.setAttribute("r", "8");
+            dot.setAttribute("stroke-width", "2");
+            dot.setAttribute("stroke", "#ffffff");
+          }
+          if (pulse) {
+            pulse.setAttribute("opacity", "0.4");
+            pulse.setAttribute("fill", i === 5 ? "#c92b2c" : "#00599a");
+            pulse.classList.add("animate-pulse");
+          }
+          if (lbl) {
+            lbl.classList.remove("hidden");
+            lbl.setAttribute("fill", i === 5 ? "#c92b2c" : "#00599a");
+          }
+        } else if (i < currentStep) {
+          // Completed state styling for dots
+          if (dot) {
+            dot.setAttribute("fill", "#10b981");
+            dot.setAttribute("r", "5.5");
+            dot.setAttribute("stroke-width", "1.5");
+            dot.setAttribute("stroke", "#ffffff");
+          }
+          if (pulse) {
+            pulse.setAttribute("opacity", "0");
+            pulse.classList.remove("animate-pulse");
+          }
+          if (lbl) {
+            lbl.classList.add("hidden");
+          }
+        } else {
+          // Pending state styling for dots
+          if (dot) {
+            dot.setAttribute("fill", "#78716c");
+            dot.setAttribute("r", "5");
+            dot.setAttribute("stroke-width", "1.5");
+            dot.setAttribute("stroke", "#ffffff");
+          }
+          if (pulse) {
+            pulse.setAttribute("opacity", "0");
+            pulse.classList.remove("animate-pulse");
+          }
+          if (lbl) {
+            lbl.classList.add("hidden");
+          }
+        }
+      }
+    }
+
+    function prevStep() {
+      if (currentStep > 1) {
+        selectStep(currentStep - 1);
+      }
+    }
+
+    function nextStep() {
+      if (currentStep < 5) {
+        selectStep(currentStep + 1);
+      }
+    }
+
+    // Init App
+    function initApp() {
+      // Setup Initial table
+      const tbody = document.getElementById("table-body");
+      if (tbody && booksData.length > 0) {
+        tbody.innerHTML = "";
+        booksData.forEach(book => {
+          const row = document.createElement("tr");
+          row.className = "hover:bg-stone-50/60 transition-colors border-b border-stone-200";
+          
+          const isSelected = book.id === activeBookId;
+          const storeHighlightClass = book.id === "1" ? "text-kblue" : "text-kred";
+          const bidangIlmuValue = book.bidang_ilmu || "Sastra & Fiksi";
+          
+          row.innerHTML = `
+            <td class="p-3 font-semibold text-black font-lora text-[13px]">${book.book_title || book.bookTitle}</td>
+            <td class="p-3 font-mono font-bold ${storeHighlightClass} text-[11px]">${book.store_name || book.storeName}</td>
+            <td class="p-3 hidden sm:table-cell text-stone-550 font-normal">${bidangIlmuValue}</td>
+            <td class="p-3 text-stone-800">${book.file_size || book.fileSize}</td>
+            <td class="p-3 font-mono text-[10.5px] text-stone-600 max-w-[150px] truncate" title="${book.creator}">${book.creator.split(" ")[0]}</td>
+            <td class="p-3 font-mono text-[10px] text-stone-600 truncate">${(book.create_date || book.createDate).substring(0, 10)}</td>
+            <td class="p-3 text-right">
+              <button onclick="selectBook('${book.id}')" class="bg-[#00599A] hover:bg-opacity-90 text-white font-bold px-2.5 py-1 text-[10px] rounded uppercase">Muat</button>
+            </td>
+          `;
+          tbody.appendChild(row);
+        });
+      }
+      
+      // Default to Sang Pemimpi load
+      selectBook(activeBookId);
+      
+      // Default to proof step 1
+      selectStep(1);
+    }
+
+    // Attempt Load of data.txt
+    window.addEventListener("DOMContentLoaded", () => {
+      fetch("./data.txt")
+        .then(res => {
+          if (!res.ok) throw new Error("Format Berkas Salah atau File Tidak Ditemukan.");
+          return res.text();
+        })
+        .then(text => {
+          const parsed = parseTSV(text);
+          if (parsed && parsed.length > 0) {
+            booksData = parsed;
+          } else {
+            booksData = fallbackData;
+          }
+          initApp();
+        })
+        .catch(err => {
+          console.warn("Gagal mengambil data.txt, menggunakan data statis terenkripsi. Detail Error: ", err);
+          booksData = fallbackData;
+          initApp();
+        });
+    });
+
+    // Animate traces dynamically inside core vectors
+    let offset = 0;
+    function animateTrace() {
+      offset -= 0.5;
+      const trace = document.getElementById("jkt-kl-trace");
+      if (trace) {
+        trace.style.strokeDashoffset = offset;
+      }
+      requestAnimationFrame(animateTrace);
+    }
+    animateTrace();
+  </script>
+</body>
+</html>

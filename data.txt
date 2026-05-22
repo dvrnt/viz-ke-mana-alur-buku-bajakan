@@ -1,0 +1,3 @@
+id	book_title	author	year	file_name	file_size	page_count	create_date	creator	modify_date	producer	store_name	origin_location	scanning_location	distribution_location
+1	Sang Pemimpi	Andrea Hirata	2013	Sang_Pemimpi_tetralogi_laskar_pelangi_no_2--_Andrea_Hirata.pdf	1351 kB	Tidak ada	2013:07:17 15:31:51+07:00	Adobe Acrobat Pro Extended 9.0.0	2013:07:17 15:31:51+07:00	Tidak ada	Rendesvouz LibXXXX	Gantung, Belitung Timur, Indonesia	Jakarta, Indonesia	Kuala Lumpur, Malaysia
+2	Laskar Pelangi	Andrea Hirata	2008	Laskar_Pelangi_-_Tetralogi_Laskar_Pelangi_1_Andrea_Hirata.pdf	780 kB	301	2008:04:13 00:41:00-07:00	Nitro PDF 5.1	2008:04:13 00:41:00-07:00	BCL easyPDF 5.10 (0420)	Matrix DigXXXX Store	Gantung, Belitung Timur, Indonesia	Jakarta, Indonesia	Kuala Lumpur, Malaysia
